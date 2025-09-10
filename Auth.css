@@ -1,0 +1,158 @@
+/* Background */
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* Purple to blue gradient */
+  font-family: "Inter", system-ui, Segoe UI, Roboto, Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* Card Container */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.1); /* Slight transparency for gradient effect */
+  backdrop-filter: blur(10px); /* Glassmorphism effect */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: #ffffff;
+  animation: fadeInSlide 0.6s ease-out;
+}
+
+/* Title and Subtitle */
+.auth-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.auth-title span.emoji {
+  font-size: 1.5rem;
+}
+
+.auth-subtitle {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+/* Input fields */
+.input-group {
+  margin-bottom: 1.2rem;
+  text-align: left;
+}
+
+.input-group label {
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+  display: block;
+  opacity: 0.8;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.input-group input:focus {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Button */
+.auth-btn {
+  width: 100%;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 8px;
+  background: #ffd700; /* Gold for a pop of color */
+  color: #1a202c;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+.auth-btn:hover {
+  transform: translateY(-2px);
+  background: #ffca28; /* Lighter gold on hover */
+}
+
+.auth-btn:disabled {
+  background: #d1c4e9;
+  cursor: not-allowed;
+}
+
+/* Footer Link */
+.auth-footer {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+}
+
+.auth-footer span {
+  color: #ffd700; /* Gold for link */
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.auth-footer span:hover {
+  color: #ffca28;
+}
+
+/* Error Message */
+.auth-error {
+  color: #ffcccc;
+  font-size: 0.85rem;
+  text-align: left;
+  margin-top: 0.5rem;
+}
+
+/* Animations */
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-card {
+  animation: fadeInSlide 0.6s ease-out;
+}
+
+/* Optional Background Particles (Creative Touch) */
+.auth-container::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 10%, transparent 20%);
+  background-size: 20px 20px;
+  opacity: 0.3;
+  animation: float 15s infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
